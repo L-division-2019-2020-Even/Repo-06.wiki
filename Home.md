@@ -1,5 +1,6 @@
 Welcome to the Repo-06 wiki!
-# Problem Definition
+#1. Problem Definition
+##1.1 Question and Answer 
 Questions|Answers|Objectives/Functions/Constraints
 ---------|-------|--------------------------------
 |1. Should the machine be automatic or manual? | The machine should be semi-automatic | Objectives
@@ -15,6 +16,10 @@ Questions|Answers|Objectives/Functions/Constraints
 
 
 
+Problem definition version 1.1: - Design a semi-automatic pinball machine, it should be portable and user-friendly and should be  entertaining, attractive and exciting.
+
+
+
 
 ## 1.2 Basic Survey and requirements 
 
@@ -24,3 +29,23 @@ Observation from Surveys | Requirements
 |2.  Time period of operation |The machine should work fine for at least 2-3 hours
 |3. Cost | Machine should be built with minimum budget
 |4. Materials to be used | Materials used to build, must be strong and light weight.
+
+
+
+
+Problem definition version 1.2: - Design a semi-automatic pinball machine, it should be portable and user friendly and should be very entertaining attractive, rejuvenating and exciting. Machine must not exceed the volume of 60 cubic cm, should weigh 2-3 kilogram. And the budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously. 
+
+
+
+## 1.3 Identifying Client's Objectives                                                                                                                                          Step 1. Prepare a list of design objectives.
+
+|Sl. No	|Objectives
+--------|---------
+|1.|The machine should be semi-automatic.
+|2.|The machine should be portable.
+|3.|The machine should be user-friendly.
+|4.|It should be entertaining and attractive.
+|5.|It should be addictive and exciting.
+|6.|It should be battery operated or should have external power supply
+
+
