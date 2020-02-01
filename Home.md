@@ -12,3 +12,9 @@ Questions|Answers|Objectives/Functions/Constraints
 |8.	How many balls should the pinball machine contain? |	It should contain 3 balls + 2 extra.| Constraint 
 |9.	Which ball should be used | The ball should be Ping pong ball, bouncing ball | constraint
 |10.	How should be the power supply 	| It  should be battery operated or should have external power supply |Objective 
+
+
+
+
+## 1.2 Basic Survey and requirements 
+
