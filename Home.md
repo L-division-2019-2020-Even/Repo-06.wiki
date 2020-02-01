@@ -58,13 +58,12 @@ Observation from Surveys | Requirements
 ## 1.4	  Identify constraints
 
 step 1. Prepare a list of design constraints
-Sl. No	| Constraints
+
+| Sl.No| Constraints
 --------|-------------
-|1.|Material used should be strong and light weight.
-
-|2.|Cost of the machine should be within 3000 rupees
-
-|3.|The maximum weight of the machine should be less than   2-3 kilogram
-|4.|It should contain 3 balls + 2 extra.
-|5.|The ball should be Ping pong ball, bouncing ball
+| 1.|Material used should be strong and light weight.
+| 2.|Cost of the machine should be within 3000 rupees
+| 3.|The maximum weight of the machine should be less than 2-3 kilogram
+| 4.|It should contain 3 balls + 2 extra.
+| 5.|The ball should be Ping pong ball, bouncing ball.
 
