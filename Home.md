@@ -54,6 +54,10 @@ Observation from Surveys | Requirements
 
 
 
+##### Problem definition version 1.3: - Design a semi-automatic Pinball machine, it should be portable and user friendly and should be entertaining, attractive and exciting. Machine must not exceed the volume of 60 cubic cm, should weigh 2-3 kilogram. And the budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously. The game should be movable and it shouldn’t be too complex. The machine should be strong and durable.
+
+
+
 
 ## 1.4	  Identify constraints
 
