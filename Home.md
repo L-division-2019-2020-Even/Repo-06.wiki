@@ -58,7 +58,7 @@ Observation from Surveys | Requirements
 ## 1.4	  Identify constraints
 
 step 1. Prepare a list of design constraints
-|Sl. No	| Constraints
+Sl. No	| Constraints
 --------|-------------
 |1.|Material used should be strong and light weight.
 
