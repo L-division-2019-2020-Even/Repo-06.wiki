@@ -41,7 +41,7 @@ Observation from Surveys | Requirements
 
 
 
-## 1.3 Identifying Client's Objectives                                                                                                                                          Step 1. Prepare a list of design objectives.
+## 1.3 Identifying Client's Objectives                                                                                                                                          
 
 |Sl. No	|Objectives
 --------|---------
@@ -61,7 +61,6 @@ Observation from Surveys | Requirements
 
 ## 1.4	  Identify constraints
 
-step 1. Prepare a list of design constraints
 
 | Sl.No| Constraints
 --------|-------------
@@ -73,9 +72,7 @@ step 1. Prepare a list of design constraints
 
 
 ## 1.5	  Establish Functions    
-                 
-Step 1. Prepare a list of design functions
-
+   
 
 |Sl. No |Functions
 --------|-----------
