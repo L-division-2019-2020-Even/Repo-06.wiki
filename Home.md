@@ -19,7 +19,7 @@ Questions|Answers|Objectives/Functions/Constraints
 ## 1.2 Basic Survey and requirements 
 
 Observation from Surveys | Requirements 
------|---|----
+-------------------------|-------
 |1. Weight of Machine |	It should be easy to carry and transportable 
 |2.  Time period of operation |The machine should work fine for at least 2-3 hours
 |3. Cost | Machine should be built with minimum budget
