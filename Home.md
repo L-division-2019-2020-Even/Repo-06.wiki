@@ -1,6 +1,8 @@
 Welcome to the Repo-06 wiki!
 #1. Problem Definition
+
 ##1.1 Question and Answer 
+
 Questions|Answers|Objectives/Functions/Constraints
 ---------|-------|--------------------------------
 |1. Should the machine be automatic or manual? | The machine should be semi-automatic | Objectives
