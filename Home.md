@@ -72,11 +72,14 @@ step 1. Prepare a list of design constraints
 | 5.|The ball should be Ping pong ball, bouncing ball.
 
 
-## 1.5	  Establish Functions                     
+## 1.5	  Establish Functions    
+                 
 Step 1. Prepare a list of design functions
+
+
 |Sl. No |Functions
 --------|-----------
-| 1.|The pinball machine should have one or more moving balls .
+|1.|The pinball machine should have one or more moving balls.
 |2.|It should launch the ball.
 |3.|The game shouldn’t be too complex.
 |4.|It should count the score and retain the highest score.
