@@ -54,14 +54,8 @@ Sl.no.|Components|Mechanism|....
 |4. | Battery | To run motors and other equipments. | http://www.qrg.northwestern.edu/projects/vss/docs/power/2-how-do-batteries-work.html
 |5. | Wiring and bread board | To make the connections | http://wiring.org.co/learning/tutorials/breadboard/
 |6. | PCB Components | A PCB allows signals and power to be routed between physical devices. | https://learn.sparkfun.com/tutorials/pcb-basics/all
-|7. | LDR Sensors |
-
-
-
-
-
- LDR has a variable resistance that changes with the light intensity that falls upon it | https://learn.sparkfun.com/tutorials/photocell-hookup-guide?_ga=2.255104910.74999942.1580536767-850649903.1580536767
-|8. | Ultrasonic sensors | ultrasonic / level sensors measure distance by using ultrasonic waves. The sensor head emits an ultrasonic wave and receives the wave reflected back from the target. ultrasonic / level sensors measure the distance to the target by measuring the time between the emission and reception. | https://www.keyence.co.in/ss/products/sensor/sensorbasics/ultrasonic/info/
+|7. | LDR Sensors |LDR has a variable resistance that changes with the light intensity that falls upon it | https://learn.sparkfun.com/tutorials/photocell-hookup-guide?_ga=2.255104910.74999942.1580536767-850649903.1580536767
+|8. | Ultrasonic sensors | ultrasonic / level sensors measure distance by using ultrasonic waves. The sensor head emits an ultrasonic wave and receives the wave reflected back from the target. ultrasonic / level sensors measure the distance to the target by measuring the time between the emission and reception.|https://www.keyence.co.in/ss/products/sensor/sensorbasics/ultrasonic/info/
 |9. | IR sensors | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. | https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ## Observations
