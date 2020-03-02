@@ -6,9 +6,11 @@
 
 #### 2.5.2 CONCEPT 2
 ##### conceptual diagram 2
+![image](https://user-images.githubusercontent.com/59824098/75663563-0b711980-5c97-11ea-9d95-a9718cd3e8f9.png)
 
 #### 2.5.3 CONCEPT 1
 ##### conceptual diagram 3
+
 
 #### 2.5.4 CONCEPT 1
 ##### conceptual diagram 4
