@@ -1,6 +1,8 @@
 ## CONCEPT GENERATION
 #### 2.5.1 CONCEPT 1
 ##### conceptual diagram 1
+![image](https://user-images.githubusercontent.com/59824098/75663156-60f8f680-5c96-11ea-95ee-bab3410a99d7.png)
+
 
 #### 2.5.2 CONCEPT 2
 ##### conceptual diagram 2
