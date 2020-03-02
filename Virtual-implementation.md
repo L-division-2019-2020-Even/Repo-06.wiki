@@ -4,7 +4,21 @@
 |1|Micro-controller|Arduino Mega|AT2560|1|-
 |2|DC geared motor |-|      |5|-
 |3|Servo motors|-|        |2|-
-|4|Body of machine|HDF
+|4|Body of machine|HDF Sheets|(100x100)cm|2|Jigsaw
+|5|Casing|Acrylic Sheets|(100x100)cm|1|Laser cutting machine
+|6|Flippers|Acrylic Sheets|(8x5)cm|3|Laser cutting Machine|
+|7|Large Rubber Bands|Rubber|large|15|-
+|8|IR Sensors|-|-|5|-
+|9|piezo sensors|-|-|10|-
+|10|LED|-|-|20|-
+|11|Speakers|-|-|3|-
+|12|Balls|-|-|3|-
+|13|Nylon rod|-|-|2|-
+|14|glue gun tube|-|-|2|-
+|15|L clamps|-|-|20|-
+|16|Screws|-|-|40|-
+|17|Super Glue|-|-|2|-
+|M seal|-|-|2|-
 
 
 
