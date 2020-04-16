@@ -45,7 +45,7 @@
 
 
 ## Electronic Circuit Diagram
-![image](https://user-images.githubusercontent.com/59824138/75658940-2cce0780-5c8f-11ea-8861-5465749d15ac.png)
+![image](https://user-images.githubusercontent.com/60094500/79469357-afcbd700-801d-11ea-824a-653b3efd0902.png)
 
 
 
