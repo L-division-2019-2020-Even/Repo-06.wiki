@@ -5,7 +5,7 @@ R = 2.5cm
 
 W = 6 * 10-3 Kg
 
-DC motor used for launching 
+## DC MOTOR USED FOR LAUNCHING 
 
 Torque required (T)
 T = F * R
