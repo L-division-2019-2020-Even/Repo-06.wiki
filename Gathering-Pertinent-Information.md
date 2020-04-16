@@ -68,7 +68,7 @@ Pinball is a type of arcade game, in which points are scored by a player manipul
 ### Joystick
 A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling.
 ## Estimated Cost
-The estimated cost of existing solution may be Rs.2000-Rs.3000
+The estimated cost of existing solution  may be Rs.2000-Rs.3000
 ## Reference website links
 
 • https://www.techradar.com/in/news/games-of-the-decade-techradars-favorite-games-from-the-last-ten-years
