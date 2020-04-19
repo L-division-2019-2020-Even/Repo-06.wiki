@@ -10,3 +10,12 @@
 
 
 ## STATEFLOW 1 
+![image](https://user-images.githubusercontent.com/60094500/79683551-9195ef00-8248-11ea-9848-1f02a15dcc12.png)
+
+
+
+
+
+
+
+## STATEFLOW 2
