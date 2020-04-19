@@ -1,4 +1,5 @@
 ## 3D MODELLING
+![image](https://user-images.githubusercontent.com/60094500/79683894-f3575880-824a-11ea-8868-5bacc222eeb4.png)
 
 ## Bill of materials
 |Sl.no|Part name|Material from which the part is made up of|Specifications of part|Quantity required|Fabrication process
